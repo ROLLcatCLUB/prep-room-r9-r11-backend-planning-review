@@ -1,0 +1,361 @@
+﻿{
+    "package_id":  "1013R_R12_PREP_ROOM_BACKEND_PLANNING_GPT_REVIEW_PACKAGE",
+    "created_at":  "2026-06-27T01:41:32+08:00",
+    "purpose":  "GPT planning review for prep-room backend integration after R9/R10/R11",
+    "current_object":  "三年级第二单元第1课《色彩的渐变》",
+    "github_upload_target_hint":  "D:\\Documents\\SmartEdu\\xiaobei-github-review\\prep-room-r9-r11-backend-planning-review",
+    "validation":  [
+                       "PASS: 1013R_R9 real textbook prep page sync",
+                       "PASS: 1013R_R10 prep room single lesson viewmodel readonly endpoint",
+                       "PASS: 1013R_R11 prep room fetch R10 viewmodel static binding",
+                       "SECRET_SCAN_LIGHT_PASS"
+                   ],
+    "boundaries":  {
+                       "R36_modified":  false,
+                       "main_shell_modified":  false,
+                       "provider_called":  false,
+                       "model_called":  false,
+                       "database_written":  false,
+                       "memory_written":  false,
+                       "vector_index_written":  false,
+                       "feishu_written":  false,
+                       "formal_apply_performed":  false
+                   },
+    "files":  [
+                  {
+                      "path":  "backend/xiaobei_ai/prep_room_single_lesson_viewmodel_1013R_R10.py",
+                      "bytes":  13079,
+                      "sha256":  "777cb8ca4eb6981b62c666302d8886d553d4bc3d90dde7ca9e6b3cd93aecc96e"
+                  },
+                  {
+                      "path":  "backend/xiaobei_ai/prep_room_task_state_bridge_1013R_R6.py",
+                      "bytes":  18604,
+                      "sha256":  "ec113e37df301d5b826909789d265fcaa69d66a4ca4ff6a2b60cd8cd740f9b51"
+                  },
+                  {
+                      "path":  "backend/xiaobei_ai/routes.py",
+                      "bytes":  7815,
+                      "sha256":  "5bf7abcb6e7f515a4be9e184c8f9718ece6ad1c36c54f01310db67d014582f6a"
+                  },
+                  {
+                      "path":  "GPT_REVIEW_PROMPT.md",
+                      "bytes":  1965,
+                      "sha256":  "4ae2ccadeec285658d0bbc8576ab3ad66121a8ab421281c15d1ccd9520672e29"
+                  },
+                  {
+                      "path":  "handoff/SESSION_HANDOFF_20260627_PREP_ROOM_R9_R10_BACKEND_AND_MECHANISM_NEXT.md",
+                      "bytes":  12519,
+                      "sha256":  "a19fd08e62e869753fa854aaa3a2b7413bc9ae1f86b1f00d026d3843e5e8435c"
+                  },
+                  {
+                      "path":  "openclaw_claude_research/CLAUDE_OPENCLAW_SHIWEI_REFERENCE_RESEARCH_REPORT_20260626.md",
+                      "bytes":  27318,
+                      "sha256":  "0051476dc2cb8584f7f09b6f430193d9f068b016e422b9532cd957ab9d89b182"
+                  },
+                  {
+                      "path":  "openclaw_visual_copy_upgrade_handoff/BASELINE_VERSION_INFO_1013L_R36.md",
+                      "bytes":  2871,
+                      "sha256":  "97d1b69cd2bc147737e2689fa6429385f970e2765fa57dbc9ee89ec11f646417"
+                  },
+                  {
+                      "path":  "openclaw_visual_copy_upgrade_handoff/OPENCLAW_COPY_PROMPT.md",
+                      "bytes":  2617,
+                      "sha256":  "a09ea27dd673c3737d3606aa8a9487fc31c789d4f2f1fd87c3e6d7a5b11e34f5"
+                  },
+                  {
+                      "path":  "openclaw_visual_copy_upgrade_handoff/OPENCLAW_OUTPUT_FOLDER_STANDARD.md",
+                      "bytes":  2698,
+                      "sha256":  "61e6971cd482fc8ac3117fbf8b6911e5fdc8cc5c4b3364d198d70b8c3e0f906e"
+                  },
+                  {
+                      "path":  "openclaw_visual_copy_upgrade_handoff/README_OPENCLAW_VISUAL_COPY_UPGRADE.md",
+                      "bytes":  2591,
+                      "sha256":  "a2550b7eb1d9ed05c61f9f959f0b2a8bb78d2130e75772af26b395172d6434ca"
+                  },
+                  {
+                      "path":  "openclaw_visual_copy_upgrade_handoff/VERSION_MANIFEST_20260626.json",
+                      "bytes":  1508,
+                      "sha256":  "b082581aa95d2a593fe638beb443a7e7449015413e1c6661dddc7c7bed8b39f5"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R10_prep_room_single_lesson_viewmodel_readonly/1013R_R10_report.md",
+                      "bytes":  898,
+                      "sha256":  "7956461466d6e675d4733b9c488ad4994ba7768df2b49c2b3d6ca201a8957adf"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R10_prep_room_single_lesson_viewmodel_readonly/1013R_R10_result.json",
+                      "bytes":  537,
+                      "sha256":  "5b369a82b481a24a63b6922ce77673537f76283276e2f4c0236e939f17aef59d"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R10_prep_room_single_lesson_viewmodel_readonly/single_lesson_viewmodel_evidence_1013R_R10.json",
+                      "bytes":  1628,
+                      "sha256":  "f00bf06696f87455944f737672b5028fb1321c9502e2ddc551f112fea1bc2090"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R11_prep_room_fetch_r10_viewmodel_static_binding/1013R_R11_2k_visual_check.png",
+                      "bytes":  1151960,
+                      "sha256":  "bae9f0792bfd20da10289dba01b7237ac49eb8eab91aac9aa9a92d73adc10d22"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R11_prep_room_fetch_r10_viewmodel_static_binding/1013R_R11_plan.md",
+                      "bytes":  7152,
+                      "sha256":  "01f64b537ee4d85f7f548b0ae912a1c59fcc4e4534a3fcbec5dec446722c6d4d"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R11_prep_room_fetch_r10_viewmodel_static_binding/1013R_R11_report.md",
+                      "bytes":  1332,
+                      "sha256":  "b5e84b70ae31ef9e612622a03add309a77c0069d6939654dcb551ce95f3cfc11"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R11_prep_room_fetch_r10_viewmodel_static_binding/1013R_R11_result.json",
+                      "bytes":  894,
+                      "sha256":  "632dccafbf896460559cf1d51e2d3f199f1071e654c10fff3225b702bcfae27c"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R11_prep_room_fetch_r10_viewmodel_static_binding/prep_room_render_canvas_deepen_v1_1013R_R11_prep_room_fetch_r10_viewmodel_static_binding.html",
+                      "bytes":  936822,
+                      "sha256":  "565c669a661ef567ff86788422c9500b45132b17a8058561bb99cc9e16f2515d"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R11_prep_room_fetch_r10_viewmodel_static_binding/r10_static_binding_evidence_1013R_R11.json",
+                      "bytes":  2480,
+                      "sha256":  "eaf2ae2ad6e5f175ddd0869e284651edd2265005ec8e997df865fcb31bb1cc0b"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R5_xiaojiao_task_state_upgrade_embedded_static/1013R_R5_report.md",
+                      "bytes":  2467,
+                      "sha256":  "746a38f217218888e70f8f77b58b71ca25cba6e03ba37fdff07780cc80b26635"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R5_xiaojiao_task_state_upgrade_embedded_static/1013R_R5_result.json",
+                      "bytes":  1888,
+                      "sha256":  "365ea316d6f04eae7e4f1722fff92f954915f1c26a0f68cdadbbea8ac692cb55"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R5_xiaojiao_task_state_upgrade_embedded_static/fixture_1013R_R5_xiaojiao_task_state_upgrade_embedded_static.json",
+                      "bytes":  6853,
+                      "sha256":  "113daf1332f108ac2f7827d9947fc150c3ae22ebcd044151c144a9c681d170bb"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R5_xiaojiao_task_state_upgrade_embedded_static/prep_room_render_canvas_deepen_v1_1013R_R5_xiaojiao_task_state_upgrade_embedded_static.html",
+                      "bytes":  30428,
+                      "sha256":  "d77de8387e6f9d9e4ece33fba798d0f997f31b38acdc6752608c6cd486d743cd"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R5_xiaojiao_task_state_upgrade_embedded_static/validate_1013R_R5_xiaojiao_task_state_upgrade_embedded_static.py",
+                      "bytes":  3470,
+                      "sha256":  "1aa2febf4c327d8edc593040a522bf55e940d813a4db24201b1e4060798134fe"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/1013R_R6_report.md",
+                      "bytes":  1089,
+                      "sha256":  "1b602c404edd351ca5a1298b27402f4ea8e59a8c32bf7607c0035864fac70b50"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/1013R_R6_result.json",
+                      "bytes":  1610,
+                      "sha256":  "d683742f5b09e68ba597f9270c39a6a433f68a7937e13fb422b02536e914b4a8"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/g3_textbook_catalog_rearranged_1013R_R6.json",
+                      "bytes":  3355,
+                      "sha256":  "5a77ca52256e7bac33e57080bee4a5916f196a3f7b6999609d6e8694b5767d82"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/g3_textbook_catalog_rearranged_1013R_R6.md",
+                      "bytes":  1148,
+                      "sha256":  "f482d970efbede48ec02f6da9229af6656bd74cf9223608842ca3b20c00a5473"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/runtime_8083_stderr.log",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/runtime_8083_stdout.log",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/runtime_action_preview_1013R_R6.json",
+                      "bytes":  1618,
+                      "sha256":  "65870ab5dffc39c3bfbe7e10ffea4a967255e80457bb21e162037bde4b801805"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/runtime_http_smoke_1013R_R6.json",
+                      "bytes":  551,
+                      "sha256":  "5203e55cde83c53a40705e439cf1b5f3742bb27fa2f9af3520e73dc3d264e425"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/runtime_route_smoke_1013R_R6.json",
+                      "bytes":  620,
+                      "sha256":  "48802398912270c0cf2b67f5c28ce44cdf56c4b8c05fbee4152a2c420513ce71"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R6_prep_room_old_material_runtime_bridge/runtime_task_state_1013R_R6.json",
+                      "bytes":  24450,
+                      "sha256":  "6ef1ba8f0cd869478b894785e71560785fdb598f1bbe5a3820842774429222a9"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R7_existing_page_runtime_task_state_binding/1013R_R7_report.md",
+                      "bytes":  1148,
+                      "sha256":  "b67bc1f506d7edd450d4e04e98c0b7ded4af556ed7e38f88d289ab52be1936d7"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R7_existing_page_runtime_task_state_binding/1013R_R7_result.json",
+                      "bytes":  1118,
+                      "sha256":  "347cd89ee6ce3dedaf116d97819d43dea30291e51ffff9f7d2fa96ec23a17c9b"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R7_existing_page_runtime_task_state_binding/prep_room_render_canvas_deepen_v1_1013R_R7_runtime_task_state_binding.html",
+                      "bytes":  888639,
+                      "sha256":  "12f92ae1ff038aaac53887487b9c5da6c5598ea56c23aa79788ad358e50ce23c"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R7_existing_page_runtime_task_state_binding/runtime_binding_evidence_1013R_R7.json",
+                      "bytes":  1738,
+                      "sha256":  "6965bcae332a2f54c530456d4159bae2051fee2dd53f99526c23d00ac60f08d5"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R8_real_textbook_semester_plan_reorder/1013R_R8_report.md",
+                      "bytes":  1180,
+                      "sha256":  "fa93f1a742ee1e75376a84976814cda9ab26cdc2eb7673696803db10583f5598"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R8_real_textbook_semester_plan_reorder/1013R_R8_result.json",
+                      "bytes":  811,
+                      "sha256":  "b8cc09ecb2bd2562c21fb34e94684d40716fa4b8240c69c4d51dbdf97566a2a9"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R8_real_textbook_semester_plan_reorder/prep_room_render_canvas_deepen_v1_1013R_R8_real_textbook_semester_plan_reorder.html",
+                      "bytes":  898735,
+                      "sha256":  "7cd8192b319fc5f4a45a70c0ccd4eb7d78b27c54e527d1418dc2d26d50ee4672"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R8_real_textbook_semester_plan_reorder/semester_plan_reorder_evidence_1013R_R8.json",
+                      "bytes":  1261,
+                      "sha256":  "402b9a4aa51907d25def812430dee771e047a21e2dbf6498e85953ee74da5c80"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_report.md",
+                      "bytes":  1015,
+                      "sha256":  "3e881153bbb25f2865bb80a9892ad796302fe030465b75914cda050aa285f31f"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_result.json",
+                      "bytes":  790,
+                      "sha256":  "febf662e1839789af0d14d48d13a15f6afc272a8048dd6ade0e9b56a41b1fce6"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_smoke_after_fix.png",
+                      "bytes":  695970,
+                      "sha256":  "09cb3465c16fb83deb4a18b51e7e0ef51cbd5c96b27485b966f80d0a3c40b03e"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_smoke_axis_polish.png",
+                      "bytes":  749560,
+                      "sha256":  "1c91473ed91a4afcefa1b1a23820e2eef9527dd184f3982690251d5f1c8a7413"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_smoke_no_trace.png",
+                      "bytes":  737615,
+                      "sha256":  "fad7ad6496cc7773be00bc24face04836b4b0dc0cba18dae85fc8d42a5dd6c71"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_2k_axis_fixed.png",
+                      "bytes":  1154198,
+                      "sha256":  "553e36a25bd3c445331cb3f6696e456bb466a4b4900836e4ba928f6d50a550b3"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_2k_axis_fixed_wider_status.png",
+                      "bytes":  1154518,
+                      "sha256":  "6046ad16636466f69c2cc691da00e12478e89b5cce7d5c9211487ec750aea7ba"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_aligned_final_check.png",
+                      "bytes":  1094909,
+                      "sha256":  "eda6f51e5f0ec406aac85b2558686f6c8147ebb044803d661c3088a9f3337205"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_centered_no_card.png",
+                      "bytes":  1095666,
+                      "sha256":  "c93af6a21f82f841f5b4e624af0d5bdfcc4957858f4db858012458995d36fb4c"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_left_axis_invisible_card.png",
+                      "bytes":  1094370,
+                      "sha256":  "0dc5eca0ee4665064a41c27ecd9f56517e18514336be051dc46c9fb6993470e9"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_left_axis_tighter.png",
+                      "bytes":  1094268,
+                      "sha256":  "17c6990315f3d27b2b83bd650ff119d5c24eefdad96d7503aa5e05ff739bfd24"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_shared_grid_axis.png",
+                      "bytes":  1095555,
+                      "sha256":  "72578f8957652976ba0e2f1b886bbca2c32b0a25079ed8e42244235361b0bce6"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_status_icons.png",
+                      "bytes":  1042589,
+                      "sha256":  "d911933c31a5b26d58116df128003208b3ae0374019e1dd49e2ae223cd9d062a"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/1013R_R9_step_flow_status_icons_v2.png",
+                      "bytes":  1042135,
+                      "sha256":  "a528e6925cbaa180ac975bd127591bdb785e0fce2421762e22b785b4e75aaca2"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/prep_page_sync_evidence_1013R_R9.json",
+                      "bytes":  1196,
+                      "sha256":  "8e8b76caf7aa568ab7b3917c3d0a5b812f3d267afe5c3ad6a0b870740d876f07"
+                  },
+                  {
+                      "path":  "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R9_real_textbook_prep_page_sync/prep_room_render_canvas_deepen_v1_1013R_R9_real_textbook_prep_page_sync.html",
+                      "bytes":  925128,
+                      "sha256":  "8387bee206322ad465ce49a29171402c8c5b29cd5d4beeae2d3006e9b838f629"
+                  },
+                  {
+                      "path":  "previous_package_index/GPT_REVIEW_PROMPT.md",
+                      "bytes":  1083,
+                      "sha256":  "8ce59a0b442717b605086501c2ac21d19f82a80f1295058de4a769c04b5ebb68"
+                  },
+                  {
+                      "path":  "previous_package_index/LATEST_REVIEW_ENTRY.md",
+                      "bytes":  1435,
+                      "sha256":  "f8031b5b310885771cc8c76ec87c1d1629c68d90abab36de95d300be48ab1b43"
+                  },
+                  {
+                      "path":  "previous_package_index/README.md",
+                      "bytes":  1982,
+                      "sha256":  "8ee7bb12d5da7d0bbbc3168c7433471a7786b3804d3d50574fc5f52eaa21ebb7"
+                  },
+                  {
+                      "path":  "previous_package_index/REVIEW_PACKAGE_MANIFEST.md",
+                      "bytes":  932,
+                      "sha256":  "f94958017188177ad67e599f81edd81b377a4b69c6596c9ac823ba0744ae32a5"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  4780,
+                      "sha256":  "44c9df1fe8d14491214fb80f17d27a3f35e96950081b828becc7ba2f102eb8ad"
+                  },
+                  {
+                      "path":  "scripts/validate_1013R_R10_prep_room_single_lesson_viewmodel_readonly.py",
+                      "bytes":  7396,
+                      "sha256":  "72c655e44649d0dfefd9018cb2cd8916b5da0f724361cce1ff28f240a9a3d535"
+                  },
+                  {
+                      "path":  "scripts/validate_1013R_R11_prep_room_fetch_r10_viewmodel_static_binding.py",
+                      "bytes":  10264,
+                      "sha256":  "73dfaf1db8e210ae1195a284eecf5196e1871b5c97887d06a9619722122d67f5"
+                  },
+                  {
+                      "path":  "scripts/validate_1013R_R9_real_textbook_prep_page_sync.py",
+                      "bytes":  8521,
+                      "sha256":  "c85e4b71cee23e465d95ea56ed18744d36cb8e1526ecb133566856f34a1909c7"
+                  }
+              ]
+}

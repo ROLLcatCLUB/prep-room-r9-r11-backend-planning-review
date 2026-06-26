@@ -1,0 +1,20 @@
+{
+  "stage_id": "1013R_R8_REAL_TEXTBOOK_SEMESTER_PLAN_REORDER",
+  "status": "PASS",
+  "validator_pass": true,
+  "created_at": "2026-06-26T14:28:28+00:00",
+  "html_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R8_real_textbook_semester_plan_reorder\\prep_room_render_canvas_deepen_v1_1013R_R8_real_textbook_semester_plan_reorder.html",
+  "checks": {
+    "real_textbook_units_reordered": true,
+    "real_textbook_lessons_reordered": true,
+    "old_semester_mainline_removed_from_r8_block": true,
+    "plan_week_count_16": true,
+    "runtime_binding_inherited": true,
+    "R7_modified": false,
+    "R36_modified": false,
+    "provider_called": false,
+    "model_called": false,
+    "formal_apply_performed": false
+  },
+  "failed_checks": []
+}

@@ -1,0 +1,23 @@
+{
+  "stage_id": "1013R_R7_EXISTING_PAGE_RUNTIME_TASK_STATE_BINDING",
+  "status": "PASS",
+  "validator_pass": true,
+  "created_at": "2026-06-26T11:04:21+00:00",
+  "html_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R7_existing_page_runtime_task_state_binding\\prep_room_render_canvas_deepen_v1_1013R_R7_runtime_task_state_binding.html",
+  "baseline_r36_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013L_R36_existing_page_static_patch_consolidation\\prep_room_render_canvas_deepen_v1_1013L_R36_consolidated.html",
+  "route": {
+    "task_state": "/api/prep-room/task-state/g3_u2_color_gradient",
+    "action": "/api/prep-room/task-state/g3_u2_color_gradient/action"
+  },
+  "checks": {
+    "existing_page_copy_created": true,
+    "runtime_task_state_fetch_bound": true,
+    "corrected_teaching_anchor": true,
+    "native_popup_styles_preserved": true,
+    "R36_modified": false,
+    "provider_called": false,
+    "model_called": false,
+    "formal_apply_performed": false
+  },
+  "failed_checks": []
+}

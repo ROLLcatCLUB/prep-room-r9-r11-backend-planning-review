@@ -1,0 +1,23 @@
+{
+  "html_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R8_real_textbook_semester_plan_reorder\\prep_room_render_canvas_deepen_v1_1013R_R8_real_textbook_semester_plan_reorder.html",
+  "source_r7_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R7_existing_page_runtime_task_state_binding\\prep_room_render_canvas_deepen_v1_1013R_R7_runtime_task_state_binding.html",
+  "baseline_r36_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013L_R36_existing_page_static_patch_consolidation\\prep_room_render_canvas_deepen_v1_1013L_R36_consolidated.html",
+  "real_units": [
+    "第一单元 记录生活",
+    "第二单元 多彩的世界",
+    "第三单元 辽阔的海洋",
+    "第四单元 红领巾告诉我",
+    "专题 青绿中国色",
+    "第五单元 足下生辉",
+    "第六单元 装点生活",
+    "第七单元 虎虎生威",
+    "第八单元 成长日记",
+    "迁移拓展"
+  ],
+  "real_lesson_count_checked": 21,
+  "plan_week_count": 16,
+  "runtime_route_inherited": true,
+  "default_view": "flexibleSemesterMap",
+  "r7_modified_with_r8": false,
+  "r36_modified_with_r8": false
+}

@@ -1,0 +1,39 @@
+{
+  "html_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R7_existing_page_runtime_task_state_binding\\prep_room_render_canvas_deepen_v1_1013R_R7_runtime_task_state_binding.html",
+  "baseline_r36_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013L_R36_existing_page_static_patch_consolidation\\prep_room_render_canvas_deepen_v1_1013L_R36_consolidated.html",
+  "task_state_title": "三年级《色彩的渐变》",
+  "task_route": "/api/prep-room/task-state/g3_u2_color_gradient",
+  "action_route": "/api/prep-room/task-state/g3_u2_color_gradient/action",
+  "default_api_base": "http://127.0.0.1:8083",
+  "r7_script_found": true,
+  "r36_contains_r7_script": false,
+  "native_popup_markers_found": {
+    "r36-edit-bubble": true,
+    "nb-edit-panel": true,
+    "nb-edit-surface": true
+  },
+  "boundary": {
+    "old_material_runtime_bridge": true,
+    "runtime_connected": true,
+    "runtime_write_allowed": false,
+    "reuse_previous_material_first": true,
+    "new_system_created": false,
+    "preview_only": true,
+    "teacher_review_required": true,
+    "textbook_catalog_rearranged": true,
+    "textbook_ocr_available": false,
+    "ai_generated_source_reference_only": true,
+    "source_material_standard_alignment_allowed": false,
+    "field_schema_standard_alignment_allowed": false,
+    "provider_called": false,
+    "model_called": false,
+    "database_written": false,
+    "memory_written": false,
+    "vector_index_written": false,
+    "feishu_written": false,
+    "formal_apply_performed": false,
+    "R36_modified": false,
+    "main_shell_modified": false,
+    "main_project_pushed": false
+  }
+}

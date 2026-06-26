@@ -1,0 +1,170 @@
+{
+  "stage_id": "1013R_R5_XIAOJIAO_TASK_STATE_UPGRADE_EMBEDDED_STATIC",
+  "stage_name": "小教任务状态化备课室升级版静态嵌入页",
+  "prototype_position": {
+    "belongs_to": "PREP_ROOM_RENDER_CANVAS_DEEPEN_V1",
+    "mode": "upgrade_version",
+    "embedded_in_unit": true,
+    "unit": "第二单元《编织·纸艺》",
+    "current_object": "四年级《穿穿编编》",
+    "not_a_separate_product_line": true
+  },
+  "boundary_flags": {
+    "preview_only": true,
+    "fixture_only": true,
+    "static_page_only": true,
+    "ai_generated_source_reference_only": true,
+    "source_material_standard_alignment_allowed": false,
+    "field_schema_standard_alignment_allowed": false,
+    "formal_apply_performed": false,
+    "R36_modified": false,
+    "main_shell_modified": false,
+    "provider_called": false,
+    "model_called": false,
+    "runtime_connected": false,
+    "database_written": false,
+    "memory_written": false,
+    "vector_index_written": false,
+    "feishu_written": false,
+    "main_project_pushed": false
+  },
+  "source_materials": [
+    {
+      "path": "fixtures/process_stream/lesson_design_normal_1013Q_R0.json",
+      "usage": "仅参考旧备课过程流的块状推进方式：老师需求、小教理解、任务规划、材料定位、预览入口；不作为字段标准。"
+    },
+    {
+      "path": "fixtures/process_stream/material_missing_1013Q_R0.json",
+      "usage": "仅参考先说明已知与缺口，再进入生成预览的产品节奏；不作为字段标准。"
+    },
+    {
+      "path": "knowledge-base/_parsed/kb_art_g4_lesson_case_lesson_851afec6a2.txt",
+      "usage": "作为《穿穿编编》与第二单元《编织·纸艺》的本地 AI 生成样例材料，只能参考，不能作为标准对齐对象或官方依据。"
+    },
+    {
+      "path": "docs/r5-product-baseline.md",
+      "usage": "R5 验收标准与小教任务状态化原则。"
+    }
+  ],
+  "workspace_context": {
+    "surface": "prep_room",
+    "space": "备课室",
+    "visible_agent_name": "小教",
+    "teacher_role": "小学美术教师",
+    "product_name": "师维智教"
+  },
+  "source_policy": {
+    "teaching_designs_in_knowledge_base": "AI 生成参考资料",
+    "previous_field_designs": "AI 生成参考结构",
+    "allowed_usage": [
+      "帮助静态页形成可读的备课场景",
+      "帮助页面呈现可能的教学对象、活动与评价方向",
+      "帮助验证小教任务状态化表达是否清楚"
+    ],
+    "forbidden_usage": [
+      "作为教学设计标准",
+      "作为字段标准",
+      "作为官方依据",
+      "作为模型输出必须对齐的答案"
+    ]
+  },
+  "unit_context": {
+    "grade": "四年级",
+    "subject": "美术",
+    "unit_title": "第二单元《编织·纸艺》",
+    "lesson_focus": "《穿穿编编》",
+    "unit_thread": "编织入门 > 纸卷魔术 > 套色纸版画",
+    "current_lesson_span": "课时1-2",
+    "performance_task": "用纸条完成一个小编织作品，练习经纬交织。"
+  },
+  "xiaojiao_task_state": {
+    "judgement": "正在备课",
+    "known_materials": [
+      "年级：四年级",
+      "课题：《穿穿编编》",
+      "单元：第二单元《编织·纸艺》",
+      "教材方向：经纬交织、纸条编织、作品完成与评价"
+    ],
+    "missing_items": [
+      "本班学生起点与操作困难",
+      "学生作品样例或教师范品照片",
+      "课时目标是否偏常规课还是公开课精备",
+      "评价维度是否沿用作业2-1"
+    ],
+    "suggested_action": "生成完整备课预览",
+    "available_preview": [
+      "教案结构",
+      "活动流程",
+      "评价建议"
+    ],
+    "confirmation_actions": [
+      "继续精修",
+      "生成课件",
+      "做评价表"
+    ]
+  },
+  "process_blocks": [
+    {
+      "block_id": "req_001",
+      "title": "老师原始需求",
+      "summary": "帮我备四年级《穿穿编编》。",
+      "status": "completed"
+    },
+    {
+      "block_id": "intent_001",
+      "title": "小教理解",
+      "summary": "本课属于第二单元《编织·纸艺》中的编织入门课，应先建立经纬交织概念，再让学生完成纸条编织小作品。",
+      "status": "completed"
+    },
+    {
+      "block_id": "plan_001",
+      "title": "任务规划",
+      "summary": "先确认单元位置，再形成课时目标、示范步骤、活动流程、作品证据与评价维度。",
+      "status": "completed"
+    },
+    {
+      "block_id": "source_001",
+      "title": "材料定位",
+      "summary": "本地样例材料含四年级第二单元《编织·纸艺》和《穿穿编编》课时安排，但它们是 AI 生成参考资料，只能辅助静态预览，不能作为标准对齐对象。",
+      "status": "completed"
+    },
+    {
+      "block_id": "preview_001",
+      "title": "完整备课预览",
+      "summary": "已组织为教案结构、活动流程、评价建议，等待老师确认下一步。",
+      "status": "ready_for_teacher"
+    }
+  ],
+  "preview_sections": {
+    "lesson_design": [
+      "课题定位：四年级第二单元《编织·纸艺》课时1-2《穿穿编编》。",
+      "学习目标：认识经线、纬线与压一挑一规律，能用纸条完成稳定的小编织作品。",
+      "示范重点：排经线、穿纬线、压紧、收边，强调交叉点要平整紧密。",
+      "学习证据：学生能说出经纬区别，展示一件纸条编织作品，并能说明自己的配色或纹样规律。"
+    ],
+    "activity_flow": [
+      "导入：观察竹编、藤编、纸条编织图片，发现交错秩序。",
+      "探究：用两根纸条模拟压一挑一，建立经纬交织手势。",
+      "示范：教师分步演示排线、穿挑、压紧、收边。",
+      "创作：学生按配色方案完成纸条编织小样。",
+      "展示：围绕技法、色彩、完整性、创意说出一个亮点和一个改进点。"
+    ],
+    "assessment": [
+      "编织技法：经纬交织是否清晰，纸条是否紧密均匀。",
+      "色彩搭配：颜色是否协调，是否形成节奏或渐变。",
+      "完整性：作品是否完成，边缘是否整齐。",
+      "创意设计：是否有自己的纹样或配色想法。"
+    ]
+  },
+  "input_placeholder": "告诉小教你要推进哪一步",
+  "acceptance_criteria": [
+    "第一眼能看出当前空间是备课室",
+    "第一眼能看出当前对象是四年级《穿穿编编》",
+    "第一眼能看出小教判断老师正在备课",
+    "能看到已知材料、缺口、建议动作",
+    "能看到预览区，而不是只有聊天气泡",
+    "能看到确认动作：继续精修、生成课件、做评价表",
+    "输入框不是请输入问题，而是告诉小教你要推进哪一步",
+    "整体观感是教师工作推进系统"
+  ]
+}

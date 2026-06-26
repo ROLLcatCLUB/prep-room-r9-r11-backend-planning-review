@@ -1,0 +1,24 @@
+{
+  "html_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R9_real_textbook_prep_page_sync\\prep_room_render_canvas_deepen_v1_1013R_R9_real_textbook_prep_page_sync.html",
+  "source_r8_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R8_real_textbook_semester_plan_reorder\\prep_room_render_canvas_deepen_v1_1013R_R8_real_textbook_semester_plan_reorder.html",
+  "baseline_r36_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013L_R36_existing_page_static_patch_consolidation\\prep_room_render_canvas_deepen_v1_1013L_R36_consolidated.html",
+  "runtime_route_inherited": true,
+  "default_view": "prepNotebook",
+  "required_text_checked": [
+    "第二单元 多彩的世界",
+    "色彩的渐变",
+    "教材第6-7页",
+    "明度",
+    "纯度",
+    "5格渐变色阶",
+    "渐变的节奏",
+    "学习单保持轻量",
+    "试色纸",
+    "作品证据"
+  ],
+  "process_step_marker_count": 12,
+  "section_marker_count": 7,
+  "render_required_lesson_flow": true,
+  "r8_modified_with_r9": false,
+  "r36_modified_with_r9": false
+}

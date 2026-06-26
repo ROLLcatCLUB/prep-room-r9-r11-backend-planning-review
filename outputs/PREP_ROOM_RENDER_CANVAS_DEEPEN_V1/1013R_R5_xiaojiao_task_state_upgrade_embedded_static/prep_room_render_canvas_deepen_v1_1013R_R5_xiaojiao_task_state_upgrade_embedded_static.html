@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>师维智教 · 备课室升级版 · 四年级《穿穿编编》</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --ink: #17211f;
+      --muted: #64706d;
+      --line: #d9e1de;
+      --line-strong: #b8c7c2;
+      --teal: #126d66;
+      --teal-soft: #dff2ef;
+      --blue: #2d5f9a;
+      --blue-soft: #e4edf8;
+      --gold: #9a6b16;
+      --gold-soft: #f7ead1;
+      --rose: #9a4e46;
+      --rose-soft: #f6e4e1;
+      --green: #2f7a4f;
+      --green-soft: #e2f2e9;
+      --shadow: 0 18px 48px rgba(18, 35, 31, .10);
+      --radius: 8px;
+      font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    .app-shell {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 76px minmax(260px, 320px) minmax(0, 1fr) minmax(280px, 360px);
+      grid-template-rows: auto 1fr auto;
+    }
+
+    .rail {
+      grid-row: 1 / 4;
+      background: #102824;
+      color: #d7ece6;
+      padding: 14px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      border-right: 1px solid rgba(255, 255, 255, .08);
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius);
+      background: #e7f7f3;
+      color: #0e554f;
+      font-weight: 800;
+      letter-spacing: 0;
+      flex: 0 0 auto;
+    }
+
+    .space-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    .space-btn {
+      height: 48px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: var(--radius);
+      color: #d7ece6;
+      background: rgba(255, 255, 255, .05);
+      display: grid;
+      place-items: center;
+      cursor: default;
+      font-size: 15px;
+    }
+
+    .space-btn.active {
+      background: #e7f7f3;
+      color: #0e554f;
+      border-color: #e7f7f3;
+      font-weight: 700;
+    }
+
+    .unit-panel {
+      grid-row: 1 / 4;
+      background: #eef4f2;
+      border-right: 1px solid var(--line);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .kicker {
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .unit-title {
+      margin: 6px 0 0;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .unit-subtitle {
+      margin: 8px 0 0;
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 13px;
+    }
+
+    .unit-map {
+      display: grid;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .unit-step {
+      min-height: 58px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .72);
+      padding: 10px 12px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .unit-step.active {
+      border-color: #9acfc8;
+      background: var(--teal-soft);
+    }
+
+    .unit-step strong {
+      font-size: 14px;
+    }
+
+    .unit-step span {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .reference-note {
+      border: 1px solid #dfc2bd;
+      background: var(--rose-soft);
+      border-radius: var(--radius);
+      color: #60332e;
+      padding: 12px;
+      display: grid;
+      gap: 6px;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .reference-note strong {
+      font-size: 13px;
+      color: #55221d;
+    }
+
+    .topbar {
+      grid-column: 3 / 5;
+      min-height: 74px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .crumbs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .crumbs strong {
+      color: var(--ink);
+      font-size: 18px;
+    }
+
+    .status-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .pill {
+      min-height: 30px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      background: #fff;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .pill.preview {
+      color: var(--gold);
+      border-color: #e4c987;
+      background: var(--gold-soft);
+    }
+
+    .workspace {
+      grid-column: 3 / 4;
+      padding: 20px 22px 92px;
+      overflow: auto;
+    }
+
+    .current-object {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 34%);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .object-title {
+      margin: 4px 0 10px;
+      font-size: 30px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    .object-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .meta-chip {
+      border: 1px solid var(--line);
+      background: #f8faf9;
+      border-radius: 999px;
+      color: #3e4c49;
+      font-size: 12px;
+      padding: 7px 10px;
+      white-space: nowrap;
+    }
+
+    .woven-board {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      min-height: 190px;
+      background:
+        linear-gradient(90deg, transparent 0 42%, rgba(255, 255, 255, .62) 42% 58%, transparent 58% 100%),
+        repeating-linear-gradient(0deg, #c85c4e 0 16px, #f0c36c 16px 32px, #2f7a76 32px 48px, #f6f8f7 48px 64px),
+        repeating-linear-gradient(90deg, rgba(31, 69, 94, .22) 0 18px, rgba(255, 255, 255, .18) 18px 36px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .woven-board::before,
+    .woven-board::after {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(255, 255, 255, .68);
+      border-radius: 6px;
+    }
+
+    .woven-board::after {
+      inset: auto 18px 18px auto;
+      width: 68px;
+      height: 68px;
+      background: rgba(255, 255, 255, .72);
+      border-color: rgba(18, 109, 102, .22);
+    }
+
+    .process-row {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 16px 0;
+    }
+
+    .process-item {
+      min-height: 88px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      padding: 12px;
+      display: grid;
+      align-content: start;
+      gap: 7px;
+    }
+
+    .process-item.active {
+      border-color: #9acfc8;
+      box-shadow: inset 0 0 0 2px rgba(18, 109, 102, .06);
+    }
+
+    .process-item span {
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .process-item strong {
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .process-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1.02fr .98fr;
+      gap: 16px;
+    }
+
+    .preview-surface,
+    .screen-seed {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .section-head {
+      min-height: 56px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+
+    .section-head span {
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tab {
+      min-height: 42px;
+      border: 0;
+      border-right: 1px solid var(--line);
+      background: #f8faf9;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .tab:last-child {
+      border-right: 0;
+    }
+
+    .tab.active {
+      color: var(--teal);
+      background: #fff;
+      font-weight: 800;
+      box-shadow: inset 0 -3px 0 var(--teal);
+    }
+
+    .preview-body {
+      padding: 16px;
+      min-height: 330px;
+    }
+
+    .preview-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .preview-list li {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 12px 12px 12px 42px;
+      min-height: 54px;
+      position: relative;
+      line-height: 1.55;
+      font-size: 14px;
+      background: #fbfcfc;
+    }
+
+    .preview-list li::before {
+      content: attr(data-index);
+      position: absolute;
+      left: 12px;
+      top: 13px;
+      width: 22px;
+      height: 22px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .screen-frame {
+      margin: 16px;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius);
+      border: 1px solid #b9c5c1;
+      background: #f9fbfb;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+    }
+
+    .screen-copy {
+      padding: 18px;
+      display: grid;
+      align-content: center;
+      gap: 10px;
+    }
+
+    .screen-copy strong {
+      font-size: 18px;
+    }
+
+    .screen-copy span {
+      color: var(--muted);
+      line-height: 1.5;
+      font-size: 13px;
+    }
+
+    .screen-weave {
+      background:
+        repeating-linear-gradient(90deg, rgba(18, 109, 102, .85) 0 14px, rgba(18, 109, 102, .12) 14px 24px),
+        repeating-linear-gradient(0deg, rgba(154, 107, 22, .52) 0 13px, rgba(154, 107, 22, .12) 13px 26px);
+      position: relative;
+    }
+
+    .screen-weave::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      background: rgba(255, 255, 255, .58);
+      border: 1px solid rgba(255, 255, 255, .78);
+      border-radius: 6px;
+    }
+
+    .screen-notes {
+      padding: 0 16px 16px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .screen-note {
+      min-height: 42px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: #3e4c49;
+      line-height: 1.45;
+    }
+
+    .inspector {
+      grid-column: 4 / 5;
+      border-left: 1px solid var(--line);
+      background: #fbfcfb;
+      padding: 20px 18px 92px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: auto;
+    }
+
+    .state-panel,
+    .actions-panel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .state-panel header,
+    .actions-panel header {
+      min-height: 52px;
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .state-panel header strong,
+    .actions-panel header strong {
+      font-size: 15px;
+    }
+
+    .agent-dot {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: var(--teal-soft);
+      color: var(--teal);
+      font-weight: 900;
+    }
+
+    .state-body {
+      padding: 14px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .judgement {
+      border: 1px solid #9acfc8;
+      border-radius: var(--radius);
+      background: var(--teal-soft);
+      padding: 12px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .judgement span {
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .judgement strong {
+      font-size: 20px;
+    }
+
+    .mini-section {
+      display: grid;
+      gap: 8px;
+    }
+
+    .mini-section h3 {
+      margin: 0;
+      font-size: 13px;
+      color: #263533;
+    }
+
+    .mini-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 7px;
+    }
+
+    .mini-list li {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfcfc;
+      min-height: 36px;
+      padding: 9px 10px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: #41504d;
+    }
+
+    .mini-list.gap li {
+      background: #fff8ed;
+      border-color: #e6cf9c;
+    }
+
+    .suggested-action {
+      border: 1px solid #9ac3e2;
+      background: var(--blue-soft);
+      color: #244d7d;
+      border-radius: var(--radius);
+      padding: 11px 12px;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .action-stack {
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .action-btn {
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      min-height: 44px;
+      background: #fff;
+      color: #263533;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 12px;
+      cursor: pointer;
+    }
+
+    .action-btn.primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .action-btn span {
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .composer {
+      position: fixed;
+      left: 76px;
+      right: 0;
+      bottom: 0;
+      min-height: 72px;
+      border-top: 1px solid var(--line);
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(12px);
+      display: grid;
+      grid-template-columns: minmax(260px, 320px) minmax(0, 1fr) minmax(280px, 360px);
+      z-index: 20;
+    }
+
+    .composer-context {
+      border-right: 1px solid var(--line);
+      padding: 12px 18px;
+      display: grid;
+      align-content: center;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .composer-context strong {
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .composer-input {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .composer-input input {
+      width: 100%;
+      min-height: 46px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius);
+      padding: 0 14px;
+      color: var(--ink);
+      background: #fbfcfc;
+      outline: none;
+    }
+
+    .composer-input input:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(18, 109, 102, .12);
+      background: #fff;
+    }
+
+    .send-btn {
+      width: 48px;
+      height: 46px;
+      border: 0;
+      border-radius: var(--radius);
+      background: var(--teal);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+
+    .composer-status {
+      border-left: 1px solid var(--line);
+      padding: 12px 18px;
+      display: grid;
+      align-content: center;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .composer-status strong {
+      color: var(--gold);
+      font-size: 13px;
+    }
+
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 86px;
+      background: #102824;
+      color: #eff8f6;
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 340px;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity .18s ease, transform .18s ease;
+      pointer-events: none;
+      z-index: 30;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1180px) {
+      .app-shell {
+        grid-template-columns: 68px minmax(230px, 280px) minmax(0, 1fr);
+      }
+
+      .topbar,
+      .workspace {
+        grid-column: 3 / 4;
+      }
+
+      .inspector {
+        grid-column: 2 / 4;
+        grid-row: auto;
+        border-left: 0;
+        border-top: 1px solid var(--line);
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .composer {
+        left: 68px;
+        grid-template-columns: minmax(230px, 280px) minmax(0, 1fr);
+      }
+
+      .composer-status {
+        display: none;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .app-shell {
+        display: block;
+      }
+
+      .rail {
+        position: sticky;
+        top: 0;
+        z-index: 15;
+        flex-direction: row;
+        min-height: 68px;
+        padding: 10px;
+      }
+
+      .space-nav {
+        flex-direction: row;
+        overflow: auto;
+        margin-top: 0;
+      }
+
+      .space-btn {
+        min-width: 48px;
+      }
+
+      .unit-panel,
+      .topbar,
+      .workspace,
+      .inspector {
+        border: 0;
+      }
+
+      .unit-panel {
+        padding: 16px;
+      }
+
+      .topbar {
+        display: grid;
+        padding: 14px 16px;
+      }
+
+      .status-pills {
+        justify-content: flex-start;
+      }
+
+      .workspace,
+      .inspector {
+        padding: 16px;
+      }
+
+      .current-object,
+      .preview-grid,
+      .inspector {
+        grid-template-columns: 1fr;
+      }
+
+      .process-row {
+        grid-template-columns: 1fr;
+      }
+
+      .composer {
+        position: sticky;
+        left: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .composer-context,
+      .composer-status {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail" aria-label="空间导航">
+      <div class="brand-mark">师维</div>
+      <nav class="space-nav" aria-label="工作空间">
+        <button class="space-btn active" type="button" title="备课室" aria-label="备课室">备</button>
+        <button class="space-btn" type="button" title="教室" aria-label="教室">教</button>
+        <button class="space-btn" type="button" title="评阅室" aria-label="评阅室">评</button>
+        <button class="space-btn" type="button" title="知识馆" aria-label="知识馆">知</button>
+        <button class="space-btn" type="button" title="档案室" aria-label="档案室">档</button>
+        <button class="space-btn" type="button" title="教研室" aria-label="教研室">研</button>
+      </nav>
+    </aside>
+
+    <aside class="unit-panel" aria-label="单元导航">
+      <section>
+        <div class="kicker">备课室 · 升级版</div>
+        <h1 class="unit-title">第二单元《编织·纸艺》</h1>
+        <p class="unit-subtitle">当前静态页嵌入在原型单元中，聚焦四年级《穿穿编编》的备课推进。</p>
+      </section>
+
+      <section class="unit-map" aria-label="单元路径">
+        <div class="unit-step active">
+          <strong>课时1-2 · 穿穿编编</strong>
+          <span>经纬交织、纸条编织、小作品完成</span>
+        </div>
+        <div class="unit-step">
+          <strong>课时3-4 · 纸卷魔术</strong>
+          <span>卷、弯、剪、贴，形成纸卷立体造型</span>
+        </div>
+        <div class="unit-step">
+          <strong>课时5-6 · 套色纸版画</strong>
+          <span>制版、拓印、套色层次与肌理表达</span>
+        </div>
+      </section>
+
+      <section class="reference-note" aria-label="资料口径">
+        <strong>参考资料口径</strong>
+        <span>资料库教学设计和旧字段设计均为 AI 生成参考资料，不作为标准对齐对象，不作为官方依据。</span>
+      </section>
+    </aside>
+
+    <header class="topbar">
+      <div class="crumbs">
+        <span>师维智教</span>
+        <span>/</span>
+        <span>备课室</span>
+        <span>/</span>
+        <strong>四年级《穿穿编编》</strong>
+      </div>
+      <div class="status-pills" aria-label="状态标记">
+        <span class="pill preview">静态预览</span>
+        <span class="pill">fixture only</span>
+        <span class="pill">AI参考材料</span>
+        <span class="pill">非标准对齐</span>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="current-object" aria-label="当前工作对象">
+        <div>
+          <div class="kicker">当前工作对象</div>
+          <h2 class="object-title">四年级《穿穿编编》</h2>
+          <p class="unit-subtitle">小教已把任务放回第二单元《编织·纸艺》的课时链路中：先读懂编织入门，再生成可确认的备课预览。</p>
+          <div class="object-meta" aria-label="对象信息">
+            <span class="meta-chip">主场景：备课室</span>
+            <span class="meta-chip">课时：1-2</span>
+            <span class="meta-chip">任务：生成完整备课预览</span>
+            <span class="meta-chip">状态：等待老师确认推进</span>
+          </div>
+        </div>
+        <div class="woven-board" role="img" aria-label="纸条经纬交织视觉示意"></div>
+      </section>
+
+      <section class="process-row" aria-label="旧备课方式升级后的过程块">
+        <div class="process-item">
+          <span>1</span>
+          <strong>老师原始需求</strong>
+          <p>帮我备四年级《穿穿编编》。</p>
+        </div>
+        <div class="process-item">
+          <span>2</span>
+          <strong>小教理解</strong>
+          <p>编织入门课，先建立经纬交织概念。</p>
+        </div>
+        <div class="process-item">
+          <span>3</span>
+          <strong>任务规划</strong>
+          <p>目标、示范、活动、作品证据和评价。</p>
+        </div>
+        <div class="process-item">
+          <span>4</span>
+          <strong>材料定位</strong>
+          <p>AI 生成样例只作场景参考，非标准。</p>
+        </div>
+        <div class="process-item active">
+          <span>5</span>
+          <strong>完整备课预览</strong>
+          <p>生成结构化预览，等待确认动作。</p>
+        </div>
+      </section>
+
+      <section class="preview-grid" aria-label="备课预览区">
+        <article class="preview-surface">
+          <header class="section-head">
+            <h2>预览区</h2>
+            <span>教案结构 / 活动流程 / 评价建议</span>
+          </header>
+          <div class="tabs" role="tablist" aria-label="预览切换">
+            <button class="tab active" type="button" data-tab="lesson" role="tab" aria-selected="true">教案结构</button>
+            <button class="tab" type="button" data-tab="flow" role="tab" aria-selected="false">活动流程</button>
+            <button class="tab" type="button" data-tab="assessment" role="tab" aria-selected="false">评价建议</button>
+          </div>
+          <div class="preview-body">
+            <ul class="preview-list" id="previewList" aria-live="polite"></ul>
+          </div>
+        </article>
+
+        <article class="screen-seed">
+          <header class="section-head">
+            <h2>课件屏种子</h2>
+            <span>少字大屏预览</span>
+          </header>
+          <div class="screen-frame" aria-label="16比9课件屏预览">
+            <div class="screen-copy">
+              <strong>压一挑一</strong>
+              <span>经线竖着排，纬线横着穿。每一次交错，都要压紧、看齐。</span>
+            </div>
+            <div class="screen-weave" role="img" aria-label="大屏编织纹样示意"></div>
+          </div>
+          <div class="screen-notes">
+            <div class="screen-note">教师示范屏：排经线 → 穿纬线 → 压紧 → 收边。</div>
+            <div class="screen-note">学生观察屏：交叉点是否平整，颜色是否有规律。</div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <aside class="inspector" aria-label="小教任务状态">
+      <section class="state-panel">
+        <header>
+          <strong>小教任务状态</strong>
+          <span class="agent-dot">教</span>
+        </header>
+        <div class="state-body">
+          <div class="judgement">
+            <span>小教判断</span>
+            <strong>正在备课</strong>
+          </div>
+
+          <div class="mini-section">
+            <h3>已知材料</h3>
+            <ul class="mini-list">
+              <li>年级：四年级</li>
+              <li>课题：四年级《穿穿编编》</li>
+              <li>单元：第二单元《编织·纸艺》</li>
+              <li>方向：经纬交织、纸条编织、作品完成</li>
+            </ul>
+          </div>
+
+          <div class="mini-section">
+            <h3>缺口</h3>
+            <ul class="mini-list gap">
+              <li>本班学生起点与容易卡住的操作点</li>
+              <li>学生作品样例或教师范品照片</li>
+              <li>常规课还是公开课精备</li>
+              <li>评价维度是否沿用作业2-1</li>
+            </ul>
+          </div>
+
+          <div class="mini-section">
+            <h3>建议动作</h3>
+            <div class="suggested-action">生成完整备课预览，再由老师选择继续精修、生成课件或做评价表。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="actions-panel">
+        <header>
+          <strong>确认动作</strong>
+          <span class="pill preview">不写入正式备课本</span>
+        </header>
+        <div class="action-stack">
+          <button class="action-btn primary" type="button" data-toast="小教已把《穿穿编编》放入继续精修队列，仍为静态预览。">继续精修 <span>›</span></button>
+          <button class="action-btn" type="button" data-toast="小教已生成课件结构预演，不调用模型、不写入课件库。">生成课件 <span>▣</span></button>
+          <button class="action-btn" type="button" data-toast="小教已整理评价表预演，评价维度只作参考，不作为标准。">做评价表 <span>✓</span></button>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="composer" aria-label="底部输入">
+    <div class="composer-context">
+      <strong>当前对象</strong>
+      <span>四年级《穿穿编编》 · 备课室</span>
+    </div>
+    <div class="composer-input">
+      <input id="teacherInput" type="text" placeholder="告诉小教你要推进哪一步" aria-label="告诉小教你要推进哪一步">
+      <button class="send-btn" id="sendBtn" type="button" title="发送" aria-label="发送">↵</button>
+    </div>
+    <div class="composer-status">
+      <strong>preview_only=true</strong>
+      <span>静态页不接模型、不接 runtime、不 formal apply。</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const previewData = {
+      lesson: [
+        "课题定位：四年级第二单元《编织·纸艺》课时1-2《穿穿编编》。",
+        "学习目标：认识经线、纬线与压一挑一规律，能用纸条完成稳定的小编织作品。",
+        "示范重点：排经线、穿纬线、压紧、收边，强调交叉点要平整紧密。",
+        "学习证据：学生能说出经纬区别，展示纸条编织作品，并说明配色或纹样规律。"
+      ],
+      flow: [
+        "导入：观察竹编、藤编、纸条编织图片，发现交错秩序。",
+        "探究：用两根纸条模拟压一挑一，建立经纬交织手势。",
+        "示范：教师分步演示排线、穿挑、压紧、收边。",
+        "创作：学生按配色方案完成纸条编织小样。",
+        "展示：围绕技法、色彩、完整性、创意说出一个亮点和一个改进点。"
+      ],
+      assessment: [
+        "编织技法：经纬交织是否清晰，纸条是否紧密均匀。",
+        "色彩搭配：颜色是否协调，是否形成节奏或渐变。",
+        "完整性：作品是否完成，边缘是否整齐。",
+        "创意设计：是否有自己的纹样或配色想法。"
+      ]
+    };
+
+    const tabLabels = {
+      lesson: "教案结构",
+      flow: "活动流程",
+      assessment: "评价建议"
+    };
+
+    const previewList = document.getElementById("previewList");
+    const tabs = Array.from(document.querySelectorAll(".tab"));
+    const toast = document.getElementById("toast");
+    const input = document.getElementById("teacherInput");
+    const sendBtn = document.getElementById("sendBtn");
+    let toastTimer = null;
+
+    function renderPreview(tabName) {
+      previewList.innerHTML = previewData[tabName].map((item, index) => (
+        `<li data-index="${index + 1}">${item}</li>`
+      )).join("");
+      tabs.forEach((tab) => {
+        const active = tab.dataset.tab === tabName;
+        tab.classList.toggle("active", active);
+        tab.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("show");
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toast.classList.remove("show"), 2600);
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        renderPreview(tab.dataset.tab);
+        showToast(`已切换到${tabLabels[tab.dataset.tab]}预览。`);
+      });
+    });
+
+    document.querySelectorAll("[data-toast]").forEach((button) => {
+      button.addEventListener("click", () => showToast(button.dataset.toast));
+    });
+
+    function sendIntent() {
+      const text = input.value.trim();
+      if (!text) {
+        showToast("先告诉小教你要推进哪一步。");
+        input.focus();
+        return;
+      }
+      showToast(`小教收到：${text}。当前仍为静态预览，不写入正式系统。`);
+      input.value = "";
+    }
+
+    sendBtn.addEventListener("click", sendIntent);
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        sendIntent();
+      }
+    });
+
+    renderPreview("lesson");
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "stage_id": "1013R_R9_REAL_TEXTBOOK_PREP_PAGE_SYNC",
+  "status": "PASS",
+  "validator_pass": true,
+  "created_at": "2026-06-26T17:40:32+00:00",
+  "html_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R9_real_textbook_prep_page_sync\\prep_room_render_canvas_deepen_v1_1013R_R9_real_textbook_prep_page_sync.html",
+  "checks": {
+    "prep_page_synced_to_real_textbook": true,
+    "old_prep_text_removed_from_r9_block": true,
+    "prep_notebook_default_view": true,
+    "render_required_lesson_flow": true,
+    "runtime_binding_inherited": true,
+    "R8_modified": false,
+    "R36_modified": false,
+    "provider_called": false,
+    "model_called": false,
+    "formal_apply_performed": false
+  },
+  "failed_checks": []
+}
